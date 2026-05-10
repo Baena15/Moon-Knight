@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Moon Knight App",
+    "slug": "moon-knight-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f0f23"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gentleman.moonknight"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0f0f23"
+      },
+      "package": "com.gentleman.moonknight"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
